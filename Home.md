@@ -23,6 +23,3 @@ Por medio de la tecnología del internet de las cosas transmitirá los datos
 que sus sensores capten del agua hacia un terminal como lo sería una
 computadora, los cuales serán revisados e investigados para realizar
 alguna acción frente a mejorar la calidad del agua.
-Debido a que al robot se lo lleva el agua y es capaz de pegarse, ahorra
-gastos en procesos de instalación como seria romper la tubería para
-instalar sensores.
