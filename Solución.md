@@ -8,7 +8,7 @@
 <img width="1371" height="2772" alt="Diagrama tumaquito drawio" src="https://github.com/user-attachments/assets/1b5aa82c-ad46-446b-8361-eb459c36563f" />
 
 ## Impacto ambiental
-
+El impacto ambiental de este robot es mínimo, ya que uno de los beneficios de este robot es conscientizar sobre la importancia de tener aguas limpias.
 
 
 
