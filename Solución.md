@@ -1,14 +1,16 @@
 ## Diagramas de caja negra
-<img width="1355" height="701" alt="caja negra drawio" src="https://github.com/user-attachments/assets/c54616c7-f466-4f4d-a533-c3cc978bb907" />
+<img width="1513" height="846" alt="Captura de pantalla 2025-11-11 112941" src="https://github.com/user-attachments/assets/571aac7c-a815-45b6-b07b-8d8f71ac3829" />
 
 ## Diagrama tecnológico
-<img width="1500" height="971" alt="image" src="https://github.com/user-attachments/assets/c791f81f-b172-4410-85d7-236ee7e76bfa" />
+
+<img width="1677" height="1015" alt="Captura de pantalla 2025-11-11 114812" src="https://github.com/user-attachments/assets/de5d4b95-168b-49b6-9d26-7f7ba007c69b" />
 
 ## Diagrama de flujo general del proyecto
 <img width="1371" height="2772" alt="Diagrama tumaquito drawio" src="https://github.com/user-attachments/assets/1b5aa82c-ad46-446b-8361-eb459c36563f" />
 
 ## Impacto ambiental
 El impacto ambiental de este robot es mínimo, ya que uno de los beneficios de este robot es conscientizar sobre la importancia de tener aguas limpias.
+
 
 
 # DATASHEETS Y DIAGRAMAS DE CONEXIÓN
