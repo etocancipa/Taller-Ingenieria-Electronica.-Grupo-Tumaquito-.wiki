@@ -11,4 +11,53 @@
 El impacto ambiental de este robot es mínimo, ya que uno de los beneficios de este robot es conscientizar sobre la importancia de tener aguas limpias.
 
 
+# DATASHEETS Y DIAGRAMAS DE CONEXIÓN
+
+## PH:
+
+<img width="806" height="870" alt="Captura de pantalla 2025-11-11 104506" src="https://github.com/user-attachments/assets/eefc919a-330b-44c1-8fb3-c190ace3655f" />
+
+<img width="683" height="528" alt="Captura de pantalla 2025-11-11 104513" src="https://github.com/user-attachments/assets/097fe732-a08a-454c-859d-302ec19564ad" />
+
+<img width="741" height="695" alt="Captura de pantalla 2025-11-11 104631" src="https://github.com/user-attachments/assets/08b557f6-da8b-403b-9bc1-167de9b2fc96" />
+
+## CONDUCTIVIDAD
+<img width="450" height="487" alt="Captura de pantalla 2025-11-11 104725" src="https://github.com/user-attachments/assets/19bb9352-f09d-4527-9ca5-06d33d3a8a78" />
+
+
+<img width="451" height="523" alt="Captura de pantalla 2025-11-11 104754" src="https://github.com/user-attachments/assets/a8f5dd4a-47d3-4fcc-a633-ebf4fe3e35af" />
+
+
+<img width="648" height="393" alt="Captura de pantalla 2025-11-11 104807" src="https://github.com/user-attachments/assets/b34ae399-9a7a-4eb0-bc46-6195f0671f8d" />
+
+## TURBIDEZ
+
+<img width="628" height="380" alt="Captura de pantalla 2025-11-11 105058" src="https://github.com/user-attachments/assets/61c0089d-136c-4b23-8b18-c084aa2f286f" />
+<img width="960" height="460" alt="Captura de pantalla 2025-11-11 105050" src="https://github.com/user-attachments/assets/7cb728fb-0397-4fa6-9cad-3c6056e36b58" />
+
+##  NOTA:
+Los 3 sensores tienen parámetros genéricos para la industria por lo que no cuentan con Datasheets específicos hacia ellos. Sus datos y parámetros se tomaron de las paginas de sus fabricadores.
+
+## Manuales y Fuentes:
+### PH: 
+https://raaflahar.medium.com/ph-4502c-sensor-diymore-how-to-use-and-calibrate-using-arduino-uno-r3-3afc2b96631
+
+
+https://cdn.awsli.com.br/969/969921/arquivos/ph-sensor-ph-4502c.pdf
+### Conductividad:
+https://wiki.dfrobot.com/gravity__analog_tds_sensor___meter_for_arduino_sku__sen0244
+
+
+https://babyelectronicsdxb.com/product/tds-meter-v1-0/
+
+
+https://randomnerdtutorials.com/esp32-tds-water-quality-sensor/
+### Turbidez:
+https://manuals.plus/es/conrad/2734647-water-turbidity-test-sensor-for-arduino-manual#electrical_characteristic_curve
+
+
+https://www.teachmemicro.com/esp32-turbidity-sensor/
+
+
+
 
