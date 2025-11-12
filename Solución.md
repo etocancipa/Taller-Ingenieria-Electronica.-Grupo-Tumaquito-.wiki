@@ -41,6 +41,14 @@ El impacto ambiental de este robot es mínimo, ya que uno de los beneficios de e
 
 <img width="899" height="961" alt="Captura de pantalla 2025-11-11 232817" src="https://github.com/user-attachments/assets/6910a973-cf38-4090-b95c-dbe9023575b2" />
 
+## CD42
+
+<img width="801" height="796" alt="Captura de pantalla 2025-11-12 023922" src="https://github.com/user-attachments/assets/97d5b77e-aead-4d4a-9ed8-0ada28cdb40b" />
+
+
+<img width="1155" height="1093" alt="Captura de pantalla 2025-11-12 023931" src="https://github.com/user-attachments/assets/78295c8b-1e56-41a2-a883-d5f8e2d26ae4" />
+
+
 
 ##  NOTA:
 Los 3 sensores tienen parámetros genéricos para la industria por lo que no cuentan con Datasheets específicos hacia ellos. Sus datos y parámetros se tomaron de las paginas de sus fabricadores.
@@ -68,6 +76,10 @@ https://www.teachmemicro.com/esp32-turbidity-sensor/
 ### ESP32
 
 https://manuals.plus/asin/B0DBW6R8SJ
+
+### CD42
+
+https://www.sigmaelectronica.net/producto/tarjeta-mh-cd42/
 
 
 
