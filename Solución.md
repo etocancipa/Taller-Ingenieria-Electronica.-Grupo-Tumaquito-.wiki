@@ -37,6 +37,11 @@ El impacto ambiental de este robot es mínimo, ya que uno de los beneficios de e
 <img width="628" height="380" alt="Captura de pantalla 2025-11-11 105058" src="https://github.com/user-attachments/assets/61c0089d-136c-4b23-8b18-c084aa2f286f" />
 <img width="960" height="460" alt="Captura de pantalla 2025-11-11 105050" src="https://github.com/user-attachments/assets/7cb728fb-0397-4fa6-9cad-3c6056e36b58" />
 
+## ESP32
+
+<img width="899" height="961" alt="Captura de pantalla 2025-11-11 232817" src="https://github.com/user-attachments/assets/6910a973-cf38-4090-b95c-dbe9023575b2" />
+
+
 ##  NOTA:
 Los 3 sensores tienen parámetros genéricos para la industria por lo que no cuentan con Datasheets específicos hacia ellos. Sus datos y parámetros se tomaron de las paginas de sus fabricadores.
 
@@ -60,6 +65,9 @@ https://manuals.plus/es/conrad/2734647-water-turbidity-test-sensor-for-arduino-m
 
 https://www.teachmemicro.com/esp32-turbidity-sensor/
 
+### ESP32
+
+https://manuals.plus/asin/B0DBW6R8SJ
 
 
 
