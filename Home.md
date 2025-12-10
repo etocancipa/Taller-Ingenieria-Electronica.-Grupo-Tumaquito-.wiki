@@ -23,3 +23,14 @@ Por medio de la tecnología del internet de las cosas transmitirá los datos
 que sus sensores capten del agua hacia un terminal como lo sería una
 computadora, los cuales serán revisados e investigados para realizar
 alguna acción frente a mejorar la calidad del agua.
+
+
+## Palabras Clave:
+
+-Calidad del agua.
+
+-Medición
+
+-Tumaco
+
+-
