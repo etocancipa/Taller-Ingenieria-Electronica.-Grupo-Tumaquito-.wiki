@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Contexto](Contexto)
 * [Diseño de la solución](Diseño-de-la-solución)
-* [Diseño e implementación del caso](Diseño-e-implementación-del-caso)
+* [Diseño e implementación del case](Diseño-e-implementación-del-case)
 * [Diseño e implementación electrónica](Diseño-e-implementación-electrónica)
 * [Diseño e implementación del software](Diseño-e-implementación-del-software)
 * [Evidencias](Evidencias)
