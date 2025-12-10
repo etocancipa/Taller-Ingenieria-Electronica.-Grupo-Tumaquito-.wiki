@@ -10,9 +10,9 @@
 * Luis Cortes
 
 
-***
+## Introducción
 
-Esta es la wiki del proyecto "Tumaquito". Aquí se documentará el contexto, diseño y solucíon planteados para la problemática de la calidad del agua en la planta de tratamiento de Tumaco.
+Esta es la wiki del proyecto "Tumaquito". Aquí se documentará el contexto, diseño y solución planteados para la problemática de la calidad del agua en la planta de tratamiento de Tumaco.
 
 Se creará una herramienta de medición, principalmente destinado al
 sistema de tuberías, que ayude a medir diferentes parámetros del agua
