@@ -5,5 +5,5 @@
 * [Diseño e implementación electrónica](Diseño-e-implementación-electrónica)
 * [Diseño e implementación del software](Diseño-e-implementación-del-software)
 * [Evidencias](Evidencias)
-* [Solución](Solucion)
+* [Solución](Solución)
 * [Conclusiones y recomendaciones futuras](Conclusiones-y-recomendaciones-futuras)
